@@ -1,0 +1,28 @@
+{
+  "name": "insta-reel-upload-server",
+  "version": "1.0.0",
+  "description": "Automated Instagram Reel upload server with Google Cloud Storage integration",
+  "main": "uploadReelGCS.js",
+  "scripts": {
+    "start": "node uploadReelGCS.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "instagram",
+    "reel",
+    "upload",
+    "automation",
+    "google-cloud-storage",
+    "nodejs"
+  ],
+  "author": "Sreejesh",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "@google-cloud/storage": "^7.13.0",
+    "express": "^4.21.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
